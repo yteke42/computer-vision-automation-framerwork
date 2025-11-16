@@ -1,0 +1,13 @@
+# Test dependencies for Computer Vision Automation Framework
+
+# Testing framework
+pytest>=7.0.0
+pytest-cov>=4.0.0
+pytest-mock>=3.10.0
+
+# Mocking utilities
+unittest-mock>=1.0.0
+
+# For testing async code (if needed)
+pytest-asyncio>=0.21.0
+

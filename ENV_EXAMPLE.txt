@@ -1,0 +1,75 @@
+# Computer Vision Automation Framework - Environment Configuration
+# Copy this file to .env and update with your actual values
+
+# ============================================
+# Database Configuration
+# ============================================
+DB_HOST=localhost
+DB_PORT=5432
+DB_NAME=automation_framework
+DB_USER=postgres
+DB_PASSWORD=your_password_here
+
+# ============================================
+# Web Dashboard Configuration
+# ============================================
+WEB_HOST=0.0.0.0
+WEB_PORT=5000
+
+# ============================================
+# Tesseract OCR Configuration
+# ============================================
+# Optional: Set if Tesseract is not in PATH
+# Windows example:
+# TESSERACT_CMD=C:/Program Files/Tesseract-OCR/tesseract.exe
+# Linux/macOS: Usually auto-detected if in PATH
+# TESSERACT_CMD=/usr/bin/tesseract
+
+# ============================================
+# Application Configuration
+# ============================================
+# Target application process name (for process monitoring)
+# TARGET_PROCESS=YourApp.exe
+
+# Application window title (for window management)
+# APP_WINDOW_TITLE=Your Application
+
+# ============================================
+# Logging Configuration
+# ============================================
+# Log level: DEBUG, INFO, WARNING, ERROR, CRITICAL
+LOG_LEVEL=INFO
+
+# Log file path (optional)
+# LOG_FILE=logs/automation.log
+
+# ============================================
+# Automation Configuration
+# ============================================
+# Template matching confidence threshold (0.0-1.0)
+# TEMPLATE_THRESHOLD=0.7
+
+# OCR confidence threshold (0-100)
+# OCR_CONFIDENCE=60
+
+# Action delay in seconds (between UI actions)
+# ACTION_DELAY=0.5
+
+# ============================================
+# Worker Node Configuration
+# ============================================
+# Heartbeat interval in seconds
+# HEARTBEAT_INTERVAL=30
+
+# Task polling interval in seconds
+# TASK_POLL_INTERVAL=5
+
+# ============================================
+# Memory Management
+# ============================================
+# Maximum memory usage in MB (0 = unlimited)
+# MAX_MEMORY_MB=0
+
+# Memory cleanup interval in seconds
+# MEMORY_CLEANUP_INTERVAL=300
+

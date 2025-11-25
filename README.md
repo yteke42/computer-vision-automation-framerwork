@@ -246,7 +246,3 @@ This is a portfolio project, but suggestions and feedback are welcome! If you fi
 ## 📝 License
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
-## 👤 Author
-
-Built as a demonstration of distributed systems, computer vision, and automation engineering skills.
